@@ -1,3 +1,11 @@
+// Wildroot — the entry point for this survival game on make.fun.
+// This file is the small packager that turns the finished game into a
+// submittable bundle: it takes the playable game folder and the
+// screenshots folder sitting next to it, copies both into the output
+// directory, and then asks the vendored make.fun helper to write the
+// dossier.json summary the judges read. Nothing here plays the game
+// itself; the game lives in game/, and this script only gathers it
+// up and describes it for the contest.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
